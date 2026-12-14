@@ -1,10 +1,10 @@
 {
  "as_of": "2026-12-11",
- "listings_as_of": "2026-12-12",
+ "listings_as_of": "2026-12-14",
  "performance_as_of": "2026-12-11",
  "performance_source": "bursa-ipo-performance-2026-12-11.json",
- "generated_at": "2026-12-12T07:41:58+00:00",
- "today": "2026-12-13",
+ "generated_at": "2026-12-14T10:58:18+00:00",
+ "today": "2026-12-14",
  "pipeline_confirmed_as_of": "2026-09-29",
  "counts": {
   "total": 197,
@@ -23,7 +23,7 @@
    "name": "Bursa Malaysia IPO Summary",
    "url": "https://www.bursamalaysia.com/listing/listing_resources/ipo/ipo_summary",
    "id": "bursa-ipo-summary",
-   "fetched_at": "2026-12-12T07:41:58+00:00"
+   "fetched_at": "2026-12-14T10:58:18+00:00"
   },
   {
    "name": "Bursa Malaysia IPO Performance for New Listings",
@@ -31,7 +31,7 @@
    "id": "bursa-ipo-performance",
    "document": "bursa-ipo-performance-2026-12-11.json",
    "as_at": "2026-12-11",
-   "fetched_at": "2026-12-12T07:41:58+00:00"
+   "fetched_at": "2026-12-14T10:58:18+00:00"
   }
  ],
  "ipos": [
@@ -5532,7 +5532,10 @@
    "adviser": null,
    "teaser": "kk-mart-retail-berhad-teaser.pdf",
    "thumb": "thumbs/kk-mart-retail-berhad-teaser.jpg",
-   "klse_code": "5360"
+   "klse_code": "5360",
+   "sector": "CONSUMER PRODUCTS & SERVICES",
+   "issue_size": 3500000000.0,
+   "market_cap": 1855000000.0
   },
   {
    "id": "empg-group-berhad",
@@ -5561,7 +5564,10 @@
    "day1_mktcap": null,
    "now_mktcap": null,
    "adviser": null,
-   "klse_code": "0488"
+   "klse_code": "0488",
+   "sector": "CONSUMER PRODUCTS & SERVICES",
+   "issue_size": 606000002.0,
+   "market_cap": 169680001.0
   },
   {
    "id": "unioleo-holdings-berhad",
@@ -5930,7 +5936,7 @@
     "klsescreener"
    ],
    "source_url": "https://www.klsescreener.com/v2/ipos",
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-14",
    "klse_code": "0490",
    "stock_code": "0490",
    "sector": null,
@@ -5947,6 +5953,6 @@
    "adviser": null
   }
  ],
- "discovery_as_of": "2026-12-13",
+ "discovery_as_of": "2026-12-14",
  "discovery_source": "https://www.klsescreener.com/v2/ipos"
 }
