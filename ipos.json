@@ -4,18 +4,18 @@
  "performance_as_of": "2026-12-11",
  "performance_source": "bursa-ipo-performance-2026-12-11.json",
  "generated_at": "2026-12-14T10:58:18+00:00",
- "today": "2026-12-14",
+ "today": "2026-12-15",
  "pipeline_confirmed_as_of": "2026-09-29",
  "counts": {
   "total": 197,
-  "upcoming": 4,
+  "upcoming": 3,
   "pipeline": 10,
-  "listed": 183,
+  "listed": 184,
   "with_teaser": 8,
   "by_year": {
    "2024": 55,
    "2025": 60,
-   "2026": 68
+   "2026": 69
   }
  },
  "sources": [
@@ -5507,7 +5507,7 @@
    "id": "kk-mart-retail-berhad",
    "name": "KK MART RETAIL BERHAD",
    "board": "MAIN",
-   "tier": "upcoming",
+   "tier": "listed",
    "year": 2026,
    "listing_date": "2026-12-15",
    "listing_label": "15 Dec 2026",
@@ -5953,6 +5953,6 @@
    "adviser": null
   }
  ],
- "discovery_as_of": "2026-12-14",
+ "discovery_as_of": "2026-12-15",
  "discovery_source": "https://www.klsescreener.com/v2/ipos"
 }
