@@ -4,7 +4,7 @@
  "performance_as_of": "2026-12-11",
  "performance_source": "bursa-ipo-performance-2026-12-11.json",
  "generated_at": "2026-12-14T10:58:18+00:00",
- "today": "2026-12-15",
+ "today": "2026-12-20",
  "pipeline_confirmed_as_of": "2026-09-29",
  "counts": {
   "total": 197,
@@ -5596,7 +5596,10 @@
    "day1_mktcap": null,
    "now_mktcap": null,
    "adviser": null,
-   "klse_code": "0489"
+   "klse_code": "0489",
+   "sector": "INDUSTRIAL PRODUCTS & SERVICES",
+   "issue_size": 500000000.0,
+   "market_cap": 100000000.0
   },
   {
    "id": "1-doc-international-berhad",
@@ -5953,6 +5956,7 @@
    "adviser": null
   }
  ],
- "discovery_as_of": "2026-12-15",
- "discovery_source": "https://www.klsescreener.com/v2/ipos"
+ "discovery_as_of": "2026-12-20",
+ "discovery_source": "https://www.klsescreener.com/v2/ipos",
+ "last_successful_sync": "2026-12-12T07:42:00+00:00"
 }
