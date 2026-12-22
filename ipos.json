@@ -4,18 +4,18 @@
  "performance_as_of": "2026-12-11",
  "performance_source": "bursa-ipo-performance-2026-12-11.json",
  "generated_at": "2026-12-14T10:58:18+00:00",
- "today": "2026-12-21",
+ "today": "2026-12-22",
  "pipeline_confirmed_as_of": "2026-09-29",
  "counts": {
   "total": 197,
-  "upcoming": 2,
+  "upcoming": 1,
   "pipeline": 10,
-  "listed": 185,
+  "listed": 186,
   "with_teaser": 8,
   "by_year": {
    "2024": 55,
    "2025": 60,
-   "2026": 70
+   "2026": 71
   }
  },
  "sources": [
@@ -5573,7 +5573,7 @@
    "id": "unioleo-holdings-berhad",
    "name": "UNIOLEO HOLDINGS BERHAD",
    "board": "ACE",
-   "tier": "upcoming",
+   "tier": "listed",
    "year": 2026,
    "listing_date": "2026-12-22",
    "listing_label": "22 Dec 2026",
@@ -5956,7 +5956,7 @@
    "adviser": null
   }
  ],
- "discovery_as_of": "2026-12-21",
+ "discovery_as_of": "2026-12-22",
  "discovery_source": "https://www.klsescreener.com/v2/ipos",
  "last_successful_sync": "2026-12-12T07:42:00+00:00"
 }
