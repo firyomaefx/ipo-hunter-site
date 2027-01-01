@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-11",
- "listings_as_of": "2026-12-14",
+ "listings_as_of": "2027-01-01",
  "performance_as_of": "2026-12-11",
  "performance_source": "bursa-ipo-performance-2026-12-11.json",
- "generated_at": "2026-12-14T10:58:18+00:00",
+ "generated_at": "2027-01-01T17:53:14+00:00",
  "today": "2027-01-01",
  "pipeline_confirmed_as_of": "2026-09-29",
  "counts": {
@@ -23,7 +23,7 @@
    "name": "Bursa Malaysia IPO Summary",
    "url": "https://www.bursamalaysia.com/listing/listing_resources/ipo/ipo_summary",
    "id": "bursa-ipo-summary",
-   "fetched_at": "2026-12-14T10:58:18+00:00"
+   "fetched_at": "2027-01-01T17:53:14+00:00"
   },
   {
    "name": "Bursa Malaysia IPO Performance for New Listings",
@@ -31,7 +31,7 @@
    "id": "bursa-ipo-performance",
    "document": "bursa-ipo-performance-2026-12-11.json",
    "as_at": "2026-12-11",
-   "fetched_at": "2026-12-14T10:58:18+00:00"
+   "fetched_at": "2027-01-01T17:53:14+00:00"
   }
  ],
  "ipos": [
@@ -2264,8 +2264,7 @@
    "status": "Listed",
    "announcement": "https://www.bursamalaysia.com/market_information/announcements/company_announcement/announcement_details?ann_id=3553718",
    "sources": [
-    "bursa-ipo-summary",
-    "klsescreener"
+    "bursa-ipo-summary"
    ],
    "stock_code": null,
    "day1_close": null,
@@ -2275,11 +2274,7 @@
    "raised": null,
    "day1_mktcap": null,
    "now_mktcap": null,
-   "adviser": null,
-   "klse_code": "5338",
-   "sector": "REAL ESTATE INVESTMENT TRUSTS",
-   "issue_size": 1600000000.0,
-   "market_cap": 1600000000.0
+   "adviser": null
   },
   {
    "id": "ping-edge-technology-berhad",
@@ -2296,8 +2291,7 @@
    "status": "Listed",
    "announcement": "https://www.bursamalaysia.com/market_information/announcements/company_announcement/announcement_details?ann_id=3558961",
    "sources": [
-    "bursa-ipo-summary",
-    "klsescreener"
+    "bursa-ipo-summary"
    ],
    "stock_code": null,
    "day1_close": null,
@@ -2307,11 +2301,7 @@
    "raised": null,
    "day1_mktcap": null,
    "now_mktcap": null,
-   "adviser": null,
-   "klse_code": "03063",
-   "sector": "CONSUMER PRODUCTS & SERVICES",
-   "issue_size": 223784000.0,
-   "market_cap": 51470320.0
+   "adviser": null
   },
   {
    "id": "cuckoo-international-mal-berhad",
@@ -2328,8 +2318,7 @@
    "status": "Listed",
    "announcement": "https://www.bursamalaysia.com/market_information/announcements/company_announcement/announcement_details?ann_id=3541724",
    "sources": [
-    "bursa-ipo-summary",
-    "klsescreener"
+    "bursa-ipo-summary"
    ],
    "stock_code": null,
    "day1_close": null,
@@ -2341,11 +2330,7 @@
    "now_mktcap": null,
    "adviser": null,
    "teaser": "cuckoo-international-mal-berhad-teaser.pdf",
-   "thumb": "thumbs/cuckoo-international-mal-berhad-teaser.jpg",
-   "klse_code": "5336",
-   "sector": "CONSUMER PRODUCTS & SERVICES",
-   "issue_size": 1432800000.0,
-   "market_cap": 1848312000.0
+   "thumb": "thumbs/cuckoo-international-mal-berhad-teaser.jpg"
   },
   {
    "id": "pan-merchant-berhad",
@@ -5515,7 +5500,7 @@
    "offer_open": "2026-11-26",
    "offer_close": "2026-12-02",
    "house": "ACM - 113",
-   "status": "Offer closed",
+   "status": "Listed",
    "announcement": "https://www.bursamalaysia.com/market_information/announcements/company_announcement/announcement_details?ann_id=3728700",
    "sources": [
     "bursa-ipo-summary",
@@ -5549,7 +5534,7 @@
    "offer_open": "2026-11-23",
    "offer_close": "2026-12-02",
    "house": "MIH-715",
-   "status": "Offer closed",
+   "status": "Listed",
    "announcement": "https://www.bursamalaysia.com/market_information/announcements/company_announcement/announcement_details?ann_id=3726894",
    "sources": [
     "bursa-ipo-summary",
@@ -5581,7 +5566,7 @@
    "offer_open": "2026-12-02",
    "offer_close": "2026-12-09",
    "house": "MIH-719",
-   "status": "Offer closed",
+   "status": "Listed",
    "announcement": "https://www.bursamalaysia.com/market_information/announcements/company_announcement/announcement_details?ann_id=3731529",
    "sources": [
     "bursa-ipo-summary",
@@ -5922,40 +5907,6 @@
    "thumb": "thumbs/sq-advanced-interconnect-berhad-teaser.jpg"
   },
   {
-   "id": "advance-technologies-asia-berhad",
-   "name": "ADVANCE TECHNOLOGIES ASIA BERHAD",
-   "board": null,
-   "tier": "upcoming",
-   "year": 2027,
-   "listing_date": "2027-01-11",
-   "listing_label": null,
-   "ipo_price": 0.23,
-   "offer_open": "2026-12-07",
-   "offer_close": "2026-12-28",
-   "house": null,
-   "status": null,
-   "announcement": null,
-   "sources": [
-    "klsescreener"
-   ],
-   "source_url": "https://www.klsescreener.com/v2/ipos",
-   "first_seen": "2026-12-14",
-   "klse_code": "0490",
-   "stock_code": "0490",
-   "sector": null,
-   "issue_size": null,
-   "market_cap": null,
-   "instrument": "ipo",
-   "day1_close": null,
-   "day1_pct": null,
-   "now_price": null,
-   "since_pct": null,
-   "raised": null,
-   "day1_mktcap": null,
-   "now_mktcap": null,
-   "adviser": null
-  },
-  {
    "id": "yc-bersatu-holdings-berhad",
    "name": "YC BERSATU HOLDINGS BERHAD",
    "board": null,
@@ -5973,9 +5924,43 @@
     "klsescreener"
    ],
    "source_url": "https://www.klsescreener.com/v2/ipos",
-   "first_seen": "2026-12-23",
+   "first_seen": "2027-01-01",
    "klse_code": "03074",
    "stock_code": "03074",
+   "sector": null,
+   "issue_size": null,
+   "market_cap": null,
+   "instrument": "ipo",
+   "day1_close": null,
+   "day1_pct": null,
+   "now_price": null,
+   "since_pct": null,
+   "raised": null,
+   "day1_mktcap": null,
+   "now_mktcap": null,
+   "adviser": null
+  },
+  {
+   "id": "advance-technologies-asia-berhad",
+   "name": "ADVANCE TECHNOLOGIES ASIA BERHAD",
+   "board": null,
+   "tier": "upcoming",
+   "year": 2027,
+   "listing_date": "2027-01-11",
+   "listing_label": null,
+   "ipo_price": 0.23,
+   "offer_open": "2026-12-07",
+   "offer_close": "2026-12-28",
+   "house": null,
+   "status": null,
+   "announcement": null,
+   "sources": [
+    "klsescreener"
+   ],
+   "source_url": "https://www.klsescreener.com/v2/ipos",
+   "first_seen": "2027-01-01",
+   "klse_code": "0490",
+   "stock_code": "0490",
    "sector": null,
    "issue_size": null,
    "market_cap": null,
