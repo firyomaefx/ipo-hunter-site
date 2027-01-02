@@ -4,7 +4,7 @@
  "performance_as_of": "2026-12-11",
  "performance_source": "bursa-ipo-performance-2026-12-11.json",
  "generated_at": "2027-01-01T17:53:14+00:00",
- "today": "2027-01-01",
+ "today": "2027-01-02",
  "pipeline_confirmed_as_of": "2026-09-29",
  "counts": {
   "total": 198,
@@ -5975,7 +5975,7 @@
    "adviser": null
   }
  ],
- "discovery_as_of": "2027-01-01",
+ "discovery_as_of": "2027-01-02",
  "discovery_source": "https://www.klsescreener.com/v2/ipos",
  "last_successful_sync": "2026-12-12T07:42:00+00:00"
 }
